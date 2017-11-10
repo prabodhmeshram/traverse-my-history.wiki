@@ -14,3 +14,4 @@
 1. Frequency of a particular tab opened.
 2. Registering if a tab was opened in same window or new tab.
 3. Customization available on Dashboard view.
+4. Time for which user was on particular url.
